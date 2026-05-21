@@ -1,0 +1,8 @@
+services:
+  sim:
+    build: .
+    user: "${UID:-1000}:${GID:-1000}"
+    volumes:
+      - .:/work
+    working_dir: /work
+    command: bash run.sh
